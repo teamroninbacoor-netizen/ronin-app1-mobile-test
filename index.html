@@ -2556,13 +2556,33 @@ function roninMyEntries(){
     getDashboardData: {settings:{},statistics:emptyStats,categories:[],recentWinners:[],categoryResults:[],nowJudging:[],awards:[],judges:[],sponsors:[]}
   };
   let publicLoadPromise=null;
+  // Public-only, same-origin backup for visitors affected by Google routing.
+  function loadBackupRoster(){
+    const controller = new AbortController();
+    const timer = window.setTimeout(function(){controller.abort();},10000);
+    return fetch(new URL('public-roster.json', window.location.href), {
+      cache:'no-store', credentials:'omit', signal:controller.signal
+    }).then(function(response){
+      if(!response.ok) throw new Error('Backup HTTP '+response.status);
+      return response.json();
+    }).then(function(data){
+      if(!data || data.ok!==true || !Array.isArray(data.judges) || !Array.isArray(data.sponsors)){
+        throw new Error('Invalid backup roster');
+      }
+      console.info('Ronin: using GitHub public roster backup.');
+      return {judges:data.judges,sponsors:data.sponsors};
+    }).catch(function(error){
+      console.warn('Ronin public roster backup unavailable:',error);
+      return {judges:[],sponsors:[],error:'Public API and backup unavailable'};
+    }).finally(function(){window.clearTimeout(timer);});
+  }
   function loadPublicRoster(){
     if(publicLoadPromise) return publicLoadPromise;
     publicLoadPromise=new Promise(function(resolve){
       const url=String(window.RONIN_PUBLIC_API_URL||'').trim();
       if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec(?:\?.*)?$/.test(url)){
         console.warn('Ronin Phase 2 test: public roster API URL not configured.');
-        resolve({judges:[],sponsors:[],error:'Public API not configured'});
+        resolve(loadBackupRoster());
         return;
       }
       let finished=false,script=null;
@@ -2574,7 +2594,7 @@ function roninMyEntries(){
         if(script)script.remove();
         if(!data||data.ok!==true||!Array.isArray(data.judges)||!Array.isArray(data.sponsors)){
           console.warn('Ronin public roster API returned invalid response:',data);
-          resolve({judges:[],sponsors:[],error:'Public API unavailable'});return;
+          resolve(loadBackupRoster());return;
         }
         resolve({judges:data.judges,sponsors:data.sponsors});
       }
