@@ -8210,6 +8210,7 @@ function renderSponsors(
 
 
   const levels = [
+    'SPECIAL',
     'PLATINUM',
     'GOLD',
     'SILVER',
@@ -8291,6 +8292,7 @@ function syncPlatinumSponsorSpeed_() {
   const bronzeDuration = 18;
 
   [
+    'special',
     'platinum',
     'gold',
     'silver',
@@ -8404,7 +8406,7 @@ function createSponsorRow(
           "
         >
           ${
-            level === 'PLATINUM'
+            (level === 'SPECIAL' || level === 'PLATINUM')
               ? '♛'
               : level === 'GOLD'
                 ? '♛'
@@ -8984,6 +8986,21 @@ function injectJudgeSponsorStyles() {
         transform:
           translateX(-50%);
       }
+    }
+
+
+    .sponsor-special {
+      border-color:#d5aa20;
+    }
+
+    .sponsor-special
+    .ronin-sponsor-tier {
+      background:
+        linear-gradient(
+          135deg,
+          #302711,
+          #171207
+        );
     }
 
 
