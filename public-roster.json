@@ -1,0 +1,233 @@
+{
+  "ok": true,
+  "judges": [
+    {
+      "NAME": "Khem Chan",
+      "TITLE": "OFFICIAL JUDGE",
+      "TYPE": "OFFICIAL",
+      "PHOTO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Judges-Photos/main/Khem%20Chan%20last.png"
+    },
+    {
+      "NAME": "Neil Aranda",
+      "TITLE": "OFFICIAL JUDGE",
+      "TYPE": "OFFICIAL",
+      "PHOTO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Judges-Photos/main/NEIL%20ARANDA.png"
+    },
+    {
+      "NAME": "Cent Madla",
+      "TITLE": "OFFICIAL JUDGE",
+      "TYPE": "OFFICIAL",
+      "PHOTO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Judges-Photos/main/CENT%20MADLA.png"
+    },
+    {
+      "NAME": "Rieden Escover",
+      "TITLE": "APPRENTICE JUDGE",
+      "TYPE": "APPRENTICE",
+      "PHOTO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Judges-Photos/main/RIEDEN%20ESCOVER.png"
+    },
+    {
+      "NAME": "Arman Mediana",
+      "TITLE": "APPRENTICE JUDGE",
+      "TYPE": "APPRENTICE",
+      "PHOTO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Judges-Photos/main/ARMAN%20MEDIANA.png"
+    },
+    {
+      "NAME": "Kenneth Rimas",
+      "TITLE": "APPRENTICE JUDGE",
+      "TYPE": "APPRENTICE",
+      "PHOTO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Judges-Photos/main/KENNETH%20RIMAS.png"
+    }
+  ],
+  "sponsors": [
+    {
+      "NAME": "City of Bacoor",
+      "LEVEL": "SPECIAL",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/City%20of%20Bacoor.JPG"
+    },
+    {
+      "NAME": "Mayor Strike Revilla",
+      "LEVEL": "SPECIAL",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Mayor%20Strike.JPG"
+    },
+    {
+      "NAME": "Barangay Molino IV",
+      "LEVEL": "SPECIAL",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Barangay%20Molino%20IV.JPG"
+    },
+    {
+      "NAME": "Sweet District by Joy",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Sweet%20District%20PLATINUM.png"
+    },
+    {
+      "NAME": "JN Betta Premium Aquatics",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/JN%20BETTA.png"
+    },
+    {
+      "NAME": "Deep Blue Aqua Products",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/DEEP%20BLUE%20Platinum.jpeg"
+    },
+    {
+      "NAME": "SKYFIN AQUATICS",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/SkyFin%20Aquatics%20new%20PLATINUM.png"
+    },
+    {
+      "NAME": "OMG BETTA FISH",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/OMG%20Betta%20Fish%20new%20PLATINUM.png"
+    },
+    {
+      "NAME": "Kuya Dom's Betta",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Kuya%20Dom%E2%80%99s%20Betta%20PLATINUM.png"
+    },
+    {
+      "NAME": "Team Ronin Bacoor",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Team%20Ronin%20new_.png"
+    },
+    {
+      "NAME": "ZARK'Z BETTA",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Zark_z%20Final.JPG"
+    },
+    {
+      "NAME": "BettaSymphony",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Betta%20Symphony%20Final.png"
+    },
+    {
+      "NAME": "House of Mayin",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/House%20of%20Mayin.jpg"
+    },
+    {
+      "NAME": "ERL Betta",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/ERL%20BETTA.png"
+    },
+    {
+      "NAME": "D'Heinz Villa",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/D%27%20Heinz%20Villa.jpeg"
+    },
+    {
+      "NAME": "Team RATBU",
+      "LEVEL": "PLATINUM",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Team%20RATBU.jpg"
+    },
+    {
+      "NAME": "Acas Bettas PH",
+      "LEVEL": "GOLD",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Acas%20Bettas%20PH.png"
+    },
+    {
+      "NAME": "RayGen Aquatic Betta Fish Indang",
+      "LEVEL": "GOLD",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/RayGen%20Final.png"
+    },
+    {
+      "NAME": "AJVS Food & Beverage Trading",
+      "LEVEL": "GOLD",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/AJVS.jpeg"
+    },
+    {
+      "NAME": "Davao UBH",
+      "LEVEL": "GOLD",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/DAVAO%20UBH%20SILVER.png"
+    },
+    {
+      "NAME": "PASIKLABAN",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Pasiklaban%20new%20SILVER.png"
+    },
+    {
+      "NAME": "Aqua Fin",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Aqua%20Fin%20SILVER.png"
+    },
+    {
+      "NAME": "Veejay Flores",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/VEEJAY.jpg"
+    },
+    {
+      "NAME": "RimSay Betta",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Rimsay%20Betta%20SILVER.jpg"
+    },
+    {
+      "NAME": "K&U Collections",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/K%26U%20collections%20SILVER.jpeg"
+    },
+    {
+      "NAME": "APEX Aquatics. PH",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/APEX%20Aquatic%20PH.png"
+    },
+    {
+      "NAME": "DIANE Meat Section",
+      "LEVEL": "SILVER",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/DIANE.jpg"
+    },
+    {
+      "NAME": "Hidden Gem Nova",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Hidden%20Gem%20Final.jpeg"
+    },
+    {
+      "NAME": "Alon's Betta",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/ALON%E2%80%99S%20BETTA%20BRONZE.png"
+    },
+    {
+      "NAME": "King's of Betta",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/KING%E2%80%99S%20OF%20BETTA%20BRONZE.jpg"
+    },
+    {
+      "NAME": "Team Reaper",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Team%20Reaper%20BRONZE.png"
+    },
+    {
+      "NAME": "RAI BETTA",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Rai%20Betta%20Master%E2%80%99s%20Kit%20BRONZE.png"
+    },
+    {
+      "NAME": "BETTA NI JYMA",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Betta%20ni%20Jyma.jpeg"
+    },
+    {
+      "NAME": "Belle's Giant Betta",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Belle%27s.jpeg"
+    },
+    {
+      "NAME": "Betta Studio",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Betta%20%20Studio%20Final.jpeg"
+    },
+    {
+      "NAME": "Betta by Golly",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/Betta%20by%20Golly%20Final.jpeg"
+    },
+    {
+      "NAME": "SHAD8 by CHAMBAKITS ni Paradox",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/SHAD8%20By%20CHAMBAKITS%20Ni%20Paradox.png"
+    },
+    {
+      "NAME": "Koms Betta",
+      "LEVEL": "BRONZE",
+      "LOGO": "https://raw.githubusercontent.com/teamroninbacoor-netizen/Sponsors-Logo/main/KOMS%20BETTA%20Bronze.jpeg"
+    }
+  ]
+}
